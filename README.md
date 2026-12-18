@@ -14,7 +14,7 @@
 
 <p>
   <a href="https://junjie-chen.info/agentic-behavioral-perception/"><img src="https://img.shields.io/badge/Project_Page-SubtleLens-163A59?style=for-the-badge" alt="Project Page" /></a>
-  <a href=""><img src="https://img.shields.io/badge/Paper-PDF-3B74A6?style=for-the-badge" alt="Paper PDF" /></a>
+  <a href="https://arxiv.org/pdf/2612.29005"><img src="https://img.shields.io/badge/Paper-PDF-3B74A6?style=for-the-badge" alt="Paper PDF" /></a>
   <a href="#todo"><img src="https://img.shields.io/badge/Code-Coming_Soon-D46F4D?style=for-the-badge" alt="Code Coming Soon" /></a>
   <a href="#citation"><img src="https://img.shields.io/badge/BibTeX-Cite-1D8060?style=for-the-badge" alt="BibTeX" /></a>
 </p>
@@ -51,7 +51,7 @@
 ## Updates & TODO
 
 - **`[2026-12-18]`** [Project Page](https://junjie-chen.info/agentic-behavioral-perception/) and interactive agent trajectory replays are live.
-- [x] Paper & Project Page
+- [x] [Paper (arXiv:2612.29005)](https://arxiv.org/abs/2612.29005) & Project Page
 - [ ] Code
 
 ---
@@ -187,7 +187,7 @@ Auditing 3,540 trajectories shows other LLM families converge on the same inspec
 ### 动态与 TODO
 
 - **`[2026-12-18]`** [项目主页](https://junjie-chen.info/agentic-behavioral-perception/)与交互式智能体轨迹回放已上线。
-- [x] 论文与项目主页
+- [x] [论文 (arXiv:2612.29005)](https://arxiv.org/abs/2612.29005) 与项目主页
 - [ ] 开源代码
 
 ---
@@ -251,12 +251,11 @@ Auditing 3,540 trajectories shows other LLM families converge on the same inspec
 
 If you find this work useful in your research, please consider citing:
 
-<!-- TODO(arXiv): replace XXXX.XXXXX with the final arXiv ID once available -->
 ```bibtex
 @article{chen2026subtlelens,
   title   = {Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction},
   author  = {Chen, Junjie and Hao, Yanbin and Liu, Pengyu and Wang, Meng},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
+  journal = {arXiv preprint arXiv:2612.29005},
   year    = {2026}
 }
 ```
